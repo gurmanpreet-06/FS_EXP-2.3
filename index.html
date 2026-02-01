@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SVG Drawing Tool</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="card">
+    <!-- Toolbar -->
+    <div class="toolbar">
+        <button class="undo-btn" id="undoBtn" disabled>⬅ Undo</button>
+        <button class="clear-btn" id="clearBtn" disabled>🗑 Clear</button>
+
+        <div class="palette">
+            <button class="color-btn active" data-color="#000000"></button>
+            <button class="color-btn" data-color="#2b7cff"></button>
+            <button class="color-btn" data-color="#dc3545"></button>
+            <button class="color-btn" data-color="#198754"></button>
+            <button class="color-btn" data-color="#fd7e14"></button>
+            <button class="color-btn" data-color="#6f42c1"></button>
+        </div>
+    </div>
+
+
+    <!-- SVG Canvas -->
+    <div class="canvas-wrapper">
+        <svg id="svgCanvas"></svg>
+    </div>
+
+    <!-- Counter -->
+    <div class="counter">
+        Circles drawn: <span id="count">0</span>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
